@@ -1,5 +1,6 @@
-TranscriptClean
-SCAFE
-Feature preparation
-Transcript and gene assembling
-transcript quantification
+* [Home](#1)
+* [TranscriptClean](#2)
+* [SCAFE](#3)
+* [Feature preparation](#4)
+* [Transcript and gene assembling](#5)
+* [Quantification](#6)
