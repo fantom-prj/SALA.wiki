@@ -38,7 +38,7 @@ perl ./code/others/SCAFE.step1.bamtoctss.pl \
 --max_softclip_length=3
 ```
 
-# 2.2 Aggregate & annotation
+## 2.2 Aggregate & annotation
 This step processes the CTSS output from Section 2.1. To handle multiple input files, create a tab-separated file (step2.CTSS.list.txt) where the first column contains the sample ID, followed by the paths to the collapsed CTSS BED file and the collapsed unencoded G CTSS BED file. This step merges genuine TSS clusters from different samples, generating merged TSS cluster regions and region-extended tCREs. Additionally, tCRE annotation is performed. All steps can be executed at once using the script: ./code/others/SCAFE.step2.sh. This step requires R and several R packages, including 'ROCR', 'PRROC', 'scales', 'caret', 'e1071', 'ggplot2', and 'reshape2'. If these packages are not available, the script will attempt to install them automatically. Manual installation will be required if the automatic installation fails.
 
 
