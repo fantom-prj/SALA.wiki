@@ -1,0 +1,5 @@
+TranscriptClean
+SCAFE
+Feature preparation
+Transcript and gene assembling
+transcript quantification
