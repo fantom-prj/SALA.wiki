@@ -12,6 +12,7 @@ cd /your/SALA/directory/
 ./data/bam_before_transcriptClean/iPSC_rep1_run1_subset.sorted.bam
 ```
 ```
+cd /your/SALA/directory/
 python TranscriptClean \
 --threads 12 \
 --sam ./data/bam_before_transcriptClean/iPSC_rep1_run1_subset.sorted.sam \
