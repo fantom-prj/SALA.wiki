@@ -13,7 +13,7 @@ wget https://www.encodeproject.org/files/GRCh38_no_alt_analysis_set_GCA_00000140
 gunzip GRCh38_no_alt_analysis_set_GCA_000001405.15.fasta.gz
 ```
 
-The BAM files and several sample_path txt files stored in the ./data folder, are used in this demo. Intermediate and final results of all the steps can be downloaded [here](https://drive.google.com/file/d/1Ek5qoKZ7rNiFyr1jwjDU3hFRRVX5KSSh/view?usp=sharing). The downloaded folder "demo_output_local" should be extracted and placed in the SALA directory to ensure correct paths in the demo.
+The BAM files and several sample_path txt files stored in the ./data folder, are used in this demo. Intermediate and final results of all the steps can be downloaded [here](https://drive.google.com/file/d/1a86FaXBh38hrP9nyFvFK6FBUne3MUJ4U/view?usp=sharing). The downloaded folder "demo_output_local" should be extracted and placed in the SALA directory, if you want to run the demo from the middle.
 
 
 
