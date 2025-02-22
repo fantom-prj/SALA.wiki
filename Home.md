@@ -4,8 +4,9 @@ This page will explain step wise from long-read BAM file to a finalized transcri
 
 
 # Before you start
+* The package is designed for linux platform. If you are using mac OS, please download the bin set [here](https://drive.google.com/drive/folders/13SqjSH0eGSH5xnKH4RE43yXtIinvCZet?usp=sharing) and replace the bin (./resources/bin & ./code/SCAFEv1.0.1/resources/bin) with the downloaded one.
 * The long-read data should be properly base-called and mapped to genome as a BAM file.
-* Please download genome fasta file and reference transcriptome files to the resources folder. The fasta file should be the same as the one your BAM file mapped to. For example:
+* Please download genome fasta file to the resources folder. The fasta file should be the same as the one your BAM file mapped to. For example:
 
 ```
 cd /your/SALA/directory/resources
