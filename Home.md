@@ -1,7 +1,7 @@
 Welcome to the SALA wiki!
 
 This page will explain step wise from long-read BAM file to a finalized transcriptome (GTF) with different types of annotation.  
-
+* Note: SALA considered 5' end and 3' end clusters as the guiding features which affect assignment of the reads into transcript model, while splicing junction is an annotating feature. Therefore, the input of high quality or annotated SJ into SALA is optional. 
 
 # Before you start
 * The package is designed for linux platform. If you are using mac OS, please download the bin set [here](https://drive.google.com/drive/folders/13SqjSH0eGSH5xnKH4RE43yXtIinvCZet?usp=sharing) and replace the bin (./resources/bin & ./code/SCAFEv1.0.1/resources/bin) with the downloaded one.
